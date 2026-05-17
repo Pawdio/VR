@@ -1,0 +1,131 @@
+.op {}
+
+.container {}
+
+.op-h2 {
+    margin-bottom: 20px;
+}
+
+.op-hr {
+    margin-bottom: 20px;
+}
+
+.op-content {
+    display: flex;
+}
+
+.op-radio1 {}
+
+.op-radio {
+    position: fixed;
+    visibility: hidden;
+}
+
+.op-radio1:checked ~ .op-labels .op-label1 {
+    background-color: black;
+    color: white;
+}
+
+.op-radio2 {}
+
+.op-radio2:checked ~ .op-labels .op-label2 {
+    background-color: black;
+    color: white;
+}
+
+.op-radio3 {}
+
+.op-radio3:checked ~ .op-labels .op-label3 {
+    background-color: black;
+    color: white;
+}
+
+
+.op-radio4 {}
+
+.op-radio4:checked ~ .op-labels .op-label4 {
+    background-color: black;
+    color: white;
+}
+
+
+.op-labels {
+    height: 600px;
+    width: 25%;
+}
+
+.op-label1 {}
+
+.op-label {
+    height: 25%;
+    width: 100%;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.op-label2 {}
+
+.op-label3 {}
+
+.op-label4 {}
+
+.op-gallery {
+    width: 75%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.op-card1 {}
+
+.op-card {
+    height: 0;
+    width: 100%;
+    position: relative;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.op-radio1:checked ~ .op-gallery .op-card1 {
+    height: 100%;
+}
+
+.op-radio2:checked ~ .op-gallery .op-card2 {
+    height: 100%;
+}
+
+.op-radio3:checked ~ .op-gallery .op-card3 {
+    height: 100%;
+}
+
+.op-radio4:checked ~ .op-gallery .op-card4 {
+    height: 100%;
+}
+
+.op-img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.op-p {
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding: 20px;
+    width: 60%;
+    text-align: right;
+}
+
+.op-card2 {}
+
+.op-card3 {}
+
+.op-card4 {}

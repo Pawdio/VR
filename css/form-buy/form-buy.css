@@ -1,0 +1,44 @@
+.buy-h2 {
+    text-align: right;
+}
+
+.buy-hr {
+    background: var(--font-color1);
+    height: 3px;
+    width: 30%;
+    margin-left: auto;
+}
+
+.buy-container hr {
+    background: black;
+    filter: none;
+    height: 5px;
+    width: 30%;
+    margin-left: auto;
+    border: 5px solid rgb(0, 0, 0);
+    opacity: 1;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-check label {
+    font-size: 1.4rem;
+}
+
+.form-check-input {
+    position: relative;
+    top: 5px;
+}
+
+.form-button {
+    margin: auto;
+    display: block;
+}
+
+.back-button {
+    margin-left: auto;
+    display: block;
+    width: fit-content;
+}

@@ -1,0 +1,60 @@
+.header {
+    padding-top: 250px;
+}
+
+.container {}
+
+.header-title {
+    text-align: center;
+    margin-bottom: 80px;
+
+}
+
+.header-text {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.header-set {
+    width: 100%;
+}
+
+.header-grafic {
+    position: relative;
+}
+
+.header-cone1 {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: conic-gradient(from 180deg at 50% 50%, #0DC5FF 0deg, #2B416B 360deg);
+
+}
+
+.header-cone2 {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    animation: rotate 19s linear infinite;
+    background: conic-gradient(from 57.12deg at 50% 50%, #00FFD1 0deg, rgba(0, 255, 209, 0) 360deg);
+}
+
+
+
+
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

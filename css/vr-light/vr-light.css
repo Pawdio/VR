@@ -1,0 +1,99 @@
+.vr-light {
+
+}
+
+.container {}
+
+.vr-light-top {
+    display: flex;
+    flex-direction: column;
+}
+
+.vr-light-upper {
+    display: flex;
+    flex-direction: row;
+    text-align: right;
+}
+
+.vr-light-upper hr {
+    width: 50%;
+    border: 1px solid black;
+    opacity: 1;
+}
+
+.vr-light-left {
+    display: flex;
+}
+
+.vr-light-img {
+}
+
+.vr-light-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+
+}
+
+.vr-light-middle {
+    display: flex;
+    flex-direction: row;
+    text-align: right;
+
+}
+
+.vr-light-bottom {
+    display: flex;
+    flex-direction: row;
+    text-align: right;
+}
+
+.vr-light-description {
+    display: flex;
+    align-items: flex-end;
+}
+
+.vr-light-description-inner {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 30px;
+    height: 1200px;
+}
+
+.vr-light-description-inner h2 {
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.vr-light-order {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 600px;
+    width: 50%;
+    background: #96adff;
+    background: linear-gradient(149deg, rgba(150, 173, 255, 1) 41%, rgba(149, 0, 255, 1) 100%, rgba(125, 31, 31, 1) 51%, rgba(0, 0, 0, 1) 100%);
+    color: white;
+    padding: 20px;
+}
+
+.vr-light-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 65%;
+    height: 100%;
+    text-align: right;
+    padding: 20px;
+}
+
+.vr-light-button {
+    padding: 20px 40px;
+    border-radius: 1px;
+    font-size: 2rem;
+}

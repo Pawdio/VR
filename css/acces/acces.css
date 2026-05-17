@@ -1,0 +1,212 @@
+.acc {}
+
+.container {}
+
+.acc-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(7, 500px);
+    gap: 20px;
+    grid-template-areas:
+        "ac1 ac1 ac2 ac2"
+        "ac1 ac1 ac3 ac3"
+        "ac4 ac4 ac5 ac6"
+        "ac7 ac7 ac8 ac8"
+        "ac9 ac9 ac9 ac9"
+        "ac10 ac11 ac11 ac11"
+        "ac12 ac12 ac13 ac13";
+}
+
+.acc-item {
+    background-color: #EFF0F1;
+}
+
+.acc-1 {
+    grid-area: ac1;
+    text-align: center;
+    position: relative;
+}
+
+.acc-1 img {
+    height: 100%;
+}
+
+.acc-1 p {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    width: 25%;
+    font-size: 1.7rem;
+}
+
+.acc-2 {
+    grid-area: ac2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: right;
+}
+
+.acc-2 hr {
+    border: 2px black solid;
+    opacity: 1;
+    width: 50%;
+    margin-left: auto;
+}
+
+.acc-3 {
+    grid-area: ac3;
+    text-align: center;
+    position: relative;
+}
+
+.acc-3 p {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 30%;
+    font-size: 1.7rem;
+}
+
+.acc-3 img {
+    height: 100%;
+}
+
+.acc-4 {
+    grid-area: ac4;
+    text-align: center;
+    position: relative;
+}
+
+.acc-4 img {
+    height: 100%;
+}
+
+.acc-4 p {
+    position: absolute;
+    right: 15px;
+    bottom: 25px;
+    font-size: 1.7rem;
+}
+
+.acc-5 {
+    grid-area: ac5;
+    text-align: center;
+}
+
+.acc-5 img {
+    height: 65%;
+}
+
+.acc-5 p {
+    font-size: 1.7rem;
+}
+
+.acc-6 {
+    grid-area: ac6;
+    text-align: center;
+}
+
+.acc-6 img {
+    height: 65%;
+}
+
+.acc-6 p {
+    font-size: 1.7rem;
+}
+
+.acc-7 {
+    grid-area: ac7;
+    text-align: center;
+}
+
+.acc-7 img {
+    height: 85%;
+}
+
+.acc-7 p {
+    font-size: 1.7rem;
+}
+
+.acc-8 {
+    grid-area: ac8;
+    text-align: center;
+}
+
+.acc-8 img {
+    height: 85%;
+}
+
+.acc-8 p {
+    font-size: 1.7rem;
+}
+
+.acc-9 {
+    grid-area: ac9;
+    position: relative;
+}
+
+.acc-9 img {
+    height: 100%;
+}
+
+.acc-9 p {
+    font-size: 1.7rem;
+    position: absolute;
+    top: 45%;
+    right: 12%;
+}
+
+.acc-10 {
+    grid-area: ac10;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.acc-10 img {
+    height: 80%;;
+}
+
+.acc-10 p {
+    font-size: 1.7rem;
+    position: absolute;
+    top: 10px;
+    right: 50px;
+}
+
+.acc-11 {
+    grid-area: ac11;
+    text-align: center;
+}
+
+.acc-11 img {
+    height: 80%;
+}
+
+.acc-12 {
+    grid-area: ac12;
+    display: flex;
+    align-items: center;
+}
+
+.acc-12 img {
+    height: 100%;
+}
+
+.acc-13 {
+    grid-area: ac13;
+    background: var(--grad3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 20px;
+    color: white;
+}
+
+.acc-13 a {
+    font-size: 2rem;
+    padding: 20px 50px;
+}

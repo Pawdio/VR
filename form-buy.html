@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="buy-section">
+        <div class="container buy-container">
+            <h2 class="buy-h2">Оформить заказ</h2>
+            <hr class="buy-hr">
+            <a href="index.html" class="btn btn-dark back-button">Back</a>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="1552519a-e186-4dac-8772-a959bfff8500">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="sample@mail.com" required name="email">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Адрес</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Санкт-Петербург, ул Московская 23" required name="adress">
+                </div>
+                <label for="exampleInputPassword1" class="form-label">Добавить к заказу</label>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1" name="case-check">
+                    <label class="form-check-label" for="exampleCheck1">Кейс</label>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1" name="frame-check">
+                    <label class="form-check-label" for="exampleCheck1">Оправу</label>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1" name="cable-check">
+                    <label class="form-check-label" for="exampleCheck1">Кабель зарядки</label>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1" name="wireless-check">
+                    <label class="form-check-label" for="exampleCheck1">Беспроводная зарядка</label>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Ваши пожелания к заказу</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="" name="wishes">
+                </div>
+                <button type="submit" class="btn btn-primary form-button">Оформить</button>
+            </form>
+        </div>
+    </section>
+
+
+</body>
+
+</html>
